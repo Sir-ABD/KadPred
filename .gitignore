@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Project outputs
+# Keeping outputs structure but ignoring large model files if desired
+# outputs/models/*.pkl
+# outputs/models/*.h5
+# outputs/models/*.keras
+# For now, we'll keep them as they might be needed for the demo, 
+# but usually large binaries shouldn't be in git. 
+# Warning: GitHub has a 100MB file limit.
+
+# OS
+.DS_Store
+Thumbs.db
